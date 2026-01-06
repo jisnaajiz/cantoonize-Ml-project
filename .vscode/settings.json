@@ -1,0 +1,6 @@
+{
+    "python.analysis.extraPaths": [
+        "./white_box_cartoonizer",
+        "./white_box_cartoonizer"
+    ]
+}
